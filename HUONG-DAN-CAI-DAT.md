@@ -4,6 +4,7 @@
 Gửi link Google Drive hoặc video → trợ lý **xem video rồi hỏi như một editor** (tối đa 8 câu chọn A/B/C, gõ `ok` là đủ) → gõ **DUYỆT** → nhận video 1080p kèm **ảnh bìa 3 khổ** và **mô tả + hashtag** cho TikTok, Facebook, YouTube. 15 mẫu phong cách TISA.
 
 **Bản 19/12 có gì mới:**
+- **Vào clip là nói ngay**: tự cắt khoảng im lặng đầu video, dò đúng cả khi quay chỗ ồn.
 - Kết mềm: nói hết câu, chậm lại, hình tối dần, nhạc nhỏ dần. Không còn cắt ngang mất tiếng.
 - Nhạc nền to rõ hơn, tự nhỏ khi có giọng nói. Hiệu ứng âm thanh liên tục hơn.
 - Hỏi có tăng tốc giọng nói không (gửi tệp nghe thử 3 tốc độ).
@@ -157,7 +158,7 @@ GỬI THÀNH PHẨM
 
 LUẬT KHÔNG PHÁ
 - Chưa DUYỆT thì chưa dựng, chưa tạo ảnh AI.
-- Không đổi nội dung, không đổi giọng. Chỉ cắt im lặng >0,35 s, từ đệm, câu vấp (nói lặp giữ lần cuối trọn câu). Tăng tốc tối đa 1.25.
+- Không đổi nội dung, không đổi giọng. Vào clip là nói ngay, không để im lặng đầu video. Chỉ cắt im lặng >0,35 s, từ đệm, câu vấp (nói lặp giữ lần cuối trọn câu). Tăng tốc tối đa 1.25.
 - Không bịa giá, số liệu, tên.
 - Graphic không che mặt, nằm trong vùng an toàn.
 - Hình minh họa người Việt/châu Á, đúng tone. Ảnh mạng phải giấy phép mở, ghi nguồn khi cần.
