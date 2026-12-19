@@ -1,9 +1,22 @@
-# 🎬 TRỢ LÝ ĐẠO DIỄN EDIT VIDEO TISA cho ChatGPT
+# 🎬 TRỢ LÝ ĐẠO DIỄN EDIT VIDEO TISA cho ChatGPT và Gemini
 **Học Viện TISA** · chạy trên đám mây, dùng ngay trên điện thoại
 
 Gửi link Google Drive hoặc video → trợ lý **xem video rồi hỏi như một editor** (tối đa 8 câu chọn A/B/C, gõ `ok` là đủ) → gõ **DUYỆT** → nhận video 1080p kèm **ảnh bìa 3 khổ** và **mô tả + hashtag** cho TikTok, Facebook, YouTube. 15 mẫu phong cách TISA.
 
+## Chọn cách dùng
+| | 💬 ChatGPT | ✨ Gemini (sổ Google Colab) |
+|---|---|---|
+| Cần có | ChatGPT trả phí | Tài khoản Google, **miễn phí** |
+| Cách làm | Nói chuyện với trợ lý | Bấm nút ▶ từng ô |
+| Cài đặt | Dán câu lệnh 1 lần (3 bước bên dưới) | **[▶ BẤM MỞ SỔ COLAB](https://colab.research.google.com/github/tieusangstudio-hash/tisa-dao-dien-chatgpt/blob/main/TISA-Dao-Dien-Colab.ipynb)** |
+| Nhân bản giọng | Bản nhẹ | Bản nhẹ + **bản sát nhất** (GPU của Google) |
+
+Câu lệnh ChatGPT **không dán vào app Gemini được**: app Gemini không chạy được bộ máy dựng video. Dùng Gemini thì mở sổ Colab, trong đó Gemini tự lên kế hoạch edit.
+
 **Bản 19/12 có gì mới:**
+- 🧬 **Gửi 1 video mẫu → tạo mẫu edit tương tự + file skill** dùng lại được (mục 4 trong menu, hoặc ô 🧬 trong sổ Colab).
+- 🎙️ **Giọng nhân bản đọc kiểu miền Nam** (chọn được Nam/Bắc), bám giọng gốc sát hơn.
+- ✨ **Bản Colab chạy bằng Gemini**, không cần ChatGPT trả phí.
 - **Vào clip là nói ngay**: tự cắt khoảng im lặng đầu video, dò đúng cả khi quay chỗ ồn.
 - Kết mềm: nói hết câu, chậm lại, hình tối dần, nhạc nhỏ dần. Không còn cắt ngang mất tiếng.
 - Nhạc nền to rõ hơn, tự nhỏ khi có giọng nói. Hiệu ứng âm thanh liên tục hơn.
@@ -16,11 +29,20 @@ Gửi link Google Drive hoặc video → trợ lý **xem video rồi hỏi như 
 
 ![Ví dụ 3 phương án](VI-DU-3-PHUONG-AN.jpg)
 
-**Cần có:** ChatGPT trả phí (Go / Plus / Pro trở lên), app ChatGPT trên điện thoại.
+**Cần có (bản ChatGPT):** ChatGPT trả phí (Go / Plus / Pro trở lên), app ChatGPT trên điện thoại.
 
 ---
 
-## ⚡ CÀI TRONG 3 BƯỚC (chỉ cần dán câu lệnh)
+## ✨ DÙNG VỚI GEMINI (sổ Colab)
+1. Bấm **[mở sổ Colab](https://colab.research.google.com/github/tieusangstudio-hash/tisa-dao-dien-chatgpt/blob/main/TISA-Dao-Dien-Colab.ipynb)**, đăng nhập Google.
+2. Bấm ▶ lần lượt: **① Cài bộ dựng** → **② Gửi video** → **③ Lên kế hoạch** → **④ Duyệt và dựng**. Đợi ô trước hiện ✅ rồi mới bấm ô sau.
+3. Google hỏi "Sổ tay này không phải do Google tạo" → bấm **Vẫn chạy**.
+
+Các ô tùy chọn: 🧬 học video mẫu · 🎙️ nghe thử giọng, lồng tiếng · ✏️ sửa kế hoạch. Dùng điện thoại thì tích ô **lưu vào Google Drive** ở bước ④.
+
+---
+
+## 💬 CÀI CHO CHATGPT TRONG 3 BƯỚC (chỉ cần dán câu lệnh)
 ChatGPT **tự tải bộ cài** từ trang này. Bạn không phải tải tệp nào.
 
 ### 📁 BƯỚC 1 – Tạo Dự án
@@ -69,7 +91,7 @@ Gõ đúng chữ trong cột trái vào chat **trong dự án**:
 | Gõ | Trợ lý làm gì |
 |---|---|
 | `Kiểm tra môi trường` | Tự tải + mở bộ máy dựng, báo **sẵn sàng** hay thiếu gì (gõ lần đầu, hoặc khi lỗi) |
-| `Bắt đầu` | Gửi menu: **1** phân tích + 3 phương án · **2** edit theo mẫu · **3** xem 15 mẫu |
+| `Bắt đầu` | Gửi menu: **1** gửi link, em phân tích · **2** edit theo mẫu · **3** xem 15 mẫu · **4** học video mẫu |
 | `Phân tích, đề xuất 3 phương án` + link Drive | Đọc kịch bản trong Drive, xin video, gửi **ảnh 3 phương án** + bảng so sánh |
 | `1` · `2` · `3` | Chọn phương án (hoặc trộn: *"hook của 1, mẫu của 2"*) → nhận bản đề xuất + ảnh xem trước |
 | `mẫu 07` | Edit theo mẫu số 07 (xem ảnh 15 mẫu để chọn số) |
@@ -77,6 +99,7 @@ Gõ đúng chữ trong cột trái vào chat **trong dự án**:
 | `DUYỆT` | Bắt đầu dựng. **Chưa gõ DUYỆT thì trợ lý không dựng** |
 | `dựng tiếp` | Dựng tiếp khi bị dừng giữa chừng (có lưu tạm, không làm lại từ đầu) |
 | `0:05 – chữ tiêu đề – đổi thành "3 BƯỚC"` | Góp ý sửa: **[giây] – [chỗ nào] – [đổi thành gì]**, mỗi ý 1 dòng |
+| `Phân tích video mẫu này, tạo skill edit tương tự` + video | Học nhịp, màu, kiểu chữ, chuyển cảnh → ảnh xem thử + bảng so sánh → gõ DUYỆT → nhận file `tisa-phong-cach-….zip`. **Tải file này vào mục Tệp của dự án** để lần sau gõ "edit theo mẫu …" |
 | `OK` | Chốt bản cuối, trợ lý hỏi có lưu thành mẫu riêng không |
 | `Lưu thành mẫu riêng tên "…"` | Lưu cách dựng để lần sau dùng lại |
 | `cài thư viện ngoại tuyến` | Sau khi đính kèm **thu-vien-ngoai-tuyen.zip** (chỉ khi máy không có mạng và báo thiếu ffmpeg) |
@@ -126,6 +149,7 @@ GÕ "BẮT ĐẦU" → gửi menu:
 1) 🔎 Gửi link Drive (video, thư mục clip, kịch bản) → em xem, phân tích rồi gợi ý cách edit
 2) ✂️ Edit ngay theo mẫu (15 mẫu, hoặc để em chọn)
 3) 🎨 Xem 15 mẫu (gửi ảnh /mnt/data/TISA-15-MAU.jpg)
+4) 🧬 Gửi 1 VIDEO MẪU → em phân tích cách edit rồi tạo mẫu edit tương tự + file skill dùng lại
 
 NHẬN VIDEO (nhận trước, hỏi sau)
 - Link Drive "Bất kỳ ai có link": pip install gdown; gdown --fuzzy LINK -O DU_AN/nguon/ (thư mục: gdown --folder LINK -O DU_AN/nguon/). Không tải được: nhờ bấm + → Tệp.
@@ -137,6 +161,11 @@ HỎI NHƯ EDITOR (theo phần hoi-y-tuong.md)
 1. Nói lại điều em thấy (3–4 dòng): nói về gì, dài bao lâu, dọc/ngang, giọng nhanh hay chậm, chỗ mạnh làm hook, chỗ yếu.
 2. Gửi tối đa 8 câu, mỗi câu A/B/C có ✅ em khuyên: mục tiêu · kiểu dựng (6 dạng: người nói / chèn B-roll anh chị gửi / em tìm hình minh họa trên mạng / ghép nhiều clip theo nhạc / lồng tiếng / giống video mẫu) · phong cách · TĂNG TỐC GIỌNG (đã đo; gửi nghe-toc.mp3: 1 giữ nguyên, 2 nhanh 10%, 3 nhanh 20%) · NHẠC NỀN từ kho 94 bài (gửi nhac-thu.mp3: bài 1, 2, 3) · ảnh bìa · kết · đăng ở đâu.
 3. Gõ "ok" = nhận hết lựa chọn ✅. Không hỏi lại lần hai. Người dùng muốn so sánh thì làm 3 PHƯƠNG ÁN theo $SKILL/references/3-phuong-an.md.
+
+HỌC VIDEO MẪU (mục 4, hoặc khi nghe "edit giống video này", "tạo skill tương tự") → làm đúng $SKILL/references/hoc-video-mau.md
+- nhan_ban.py khung → nhan_ban.py nhap → MỞ 4 ảnh soi bằng mắt, sửa phong-cach.json → nhan_ban.py kiem (ĐẠT) → gửi ảnh xem thử + bảng so sánh mẫu/bản mới → DUYỆT → hoc_mau.py dong-goi → gửi tisa-phong-cach-<tên>.zip, dặn tải zip vào Tệp của Dự án để lần sau dùng lại.
+- Chỉ học phong cách, không lấy logo, hình, nhạc, chữ của video mẫu. Nói thật chỗ chưa giống.
+- Thấy tisa-phong-cach-*.zip có sẵn: giải nén, dùng "phong_cach": "<đường dẫn phong-cach.json>".
 
 DỰNG
 - Viết BẢN ĐỀ XUẤT (A đề xuất · B kịch bản sau cắt · C cách dựng theo mốc) và DU_AN/ke-hoach.json theo $SKILL/references/ke-hoach-mau.json ("toc_do", "nhac": {"file": "<tên bài trong kho>"}, "ket").

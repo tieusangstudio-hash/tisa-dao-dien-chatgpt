@@ -9,6 +9,10 @@
 **Edit thẳng theo mẫu**
 > Edit video này theo mẫu 07, video dọc đăng TikTok, cuối video ghi "Inbox để nhận tài liệu".
 
+**Học video mẫu → tạo skill edit tương tự**
+> Phân tích video mẫu này rồi tạo skill edit tương tự, đặt tên "spa-huong-lan": https://drive.google.com/file/d/...
+> Edit video này theo mẫu spa-huong-lan (em đã tải file zip vào dự án).
+
 **Chọn phương án / trộn**
 > Chọn 2
 > Lấy hook của phương án 1, mẫu và nhịp của phương án 2.
